@@ -1,0 +1,87 @@
+[
+ {
+  "file": "videos/video-10-bot-group-chat.mp4",
+  "status": "scheduled",
+  "youtube_id": "k-Ve5O4R3M8",
+  "publish_at": "2026-12-22T12:00:00-08:00",
+  "title": "I put 8 trading bots in a group chat 💬 #shorts"
+ },
+ {
+  "file": "videos/video-11-bad-month.mp4",
+  "status": "queued",
+  "title": "What my trading bot does when it's losing #shorts",
+  "tags": [
+   "trading bot",
+   "risk management",
+   "drawdown",
+   "kill switch",
+   "position sizing",
+   "python trading bot",
+   "paper trading",
+   "trading psychology"
+  ],
+  "description": "Most trading bots keep firing trades no matter how badly they're doing. Matrix Bot Paper Trader has survival rules built in:\n• Down 12.5% from its peak: probation. Trade size is cut in half, and Skeptic demands a 2.5x payoff instead of 2x.\n• Down 25%: kill switch. It sells everything, stops buying, and waits for you to turn it back on.\n\nFull Python source code, 8-bot team, free Alpaca paper account, setup guide for Windows and Mac.\n\nGet it here ($79, one-time): https://djamestune4.gumroad.com/l/paper-trader\n\nThe drawdown shown is an example. Paper trading only. Educational software, not financial advice. Trading involves risk.\n\n#tradingbot #riskmanagement #python #shorts"
+ },
+ {
+  "file": "videos/video-12-day-in-the-life.mp4",
+  "status": "queued",
+  "title": "A day in the life of my 8-bot trading team #shorts",
+  "tags": [
+   "trading bot",
+   "day in the life",
+   "automated trading",
+   "python trading bot",
+   "algorithmic trading",
+   "paper trading",
+   "alpaca api",
+   "learn to trade"
+  ],
+  "description": "While I'm at work, my bot team runs on a schedule: news check, chart scan, trade proposals, 13 safety checks, position sizing, and orders with a stop-loss, all on a paper account. After the close it updates the account, and after any losing trade Reaper runs a post-mortem.\n\nYou set it up once in about 20 minutes with the included guide for Windows and Mac.\n\nGet it here ($79, one-time): https://djamestune4.gumroad.com/l/paper-trader\n\nTimes are approximate and shown as an example schedule. Paper trading only. Educational software, not financial advice. Trading involves risk.\n\n#tradingbot #dayinthelife #python #shorts"
+ },
+ {
+  "file": "videos/video-13-why-no-buy.mp4",
+  "status": "queued",
+  "title": "I asked my trading bot why it didn't buy TSLA #shorts",
+  "tags": [
+   "trading bot",
+   "python trading bot",
+   "risk reward",
+   "algorithmic trading",
+   "paper trading",
+   "learn to trade",
+   "stock market",
+   "tesla stock"
+  ],
+  "description": "The setup was there and Hunter proposed the trade. But it only paid 1.3x the risk, and Skeptic's minimum is 2x. No signature, no order. Every \"no\" from Matrix Bot Paper Trader comes with a reason, so you learn as much from the trades it skips as from the ones it takes.\n\nFull Python source code, 8-bot team, free Alpaca paper account, setup guide for Windows and Mac.\n\nGet it here ($79, one-time): https://djamestune4.gumroad.com/l/paper-trader\n\nThe trade shown is an example. Paper trading only. Educational software, not financial advice. Trading involves risk.\n\n#tradingbot #python #algotrading #shorts"
+ },
+ {
+  "file": "videos/video-14-most-bots-vs-mine.mp4",
+  "status": "queued",
+  "title": "Most trading bots vs. the one I built #shorts",
+  "tags": [
+   "trading bot",
+   "best trading bot",
+   "python trading bot",
+   "algorithmic trading",
+   "paper trading",
+   "risk management",
+   "learn to trade"
+  ],
+  "description": "One strategy vs. 8 bots that check each other. A black box vs. a bot that explains every trade. Trading harder when losing vs. cutting size at -12.5% and stopping at -25%. Real money from day 1 vs. paper money first. A monthly subscription vs. $79 once, and you own the code.\n\nMatrix Bot Paper Trader: full Python source code, free Alpaca paper account, setup guide for Windows and Mac.\n\nGet it here ($79, one-time): https://djamestune4.gumroad.com/l/paper-trader\n\nPaper trading only. Educational software, not financial advice. Trading involves risk.\n\n#tradingbot #python #algotrading #shorts"
+ },
+ {
+  "file": "videos/video-15-what-you-get-bright.mp4",
+  "status": "queued",
+  "title": "A trading bot that explains every trade in plain English #shorts",
+  "tags": [
+   "trading bot",
+   "python trading bot",
+   "paper trading",
+   "learn to trade",
+   "algorithmic trading",
+   "alpaca",
+   "stock market for beginners"
+  ],
+  "description": "What you get:\n• Full Python source code\n• 20-minute setup guide for Windows and Mac, no coding needed\n• Works with a free Alpaca paper account\n• 8-bot decision team that explains every trade\n• History replay to test rules on years of data\n• Built-in kill switch at a 25% drawdown\n\nGet it here ($79, one-time): https://djamestune4.gumroad.com/l/paper-trader\n\nPaper trading only. Educational software, not financial advice. Trading involves risk.\n\n#tradingbot #python #papertrading #shorts"
+ }
+]
