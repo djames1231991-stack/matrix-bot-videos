@@ -8,7 +8,7 @@
  },
  {
   "file": "videos/video-11-bad-month.mp4",
-  "status": "queued",
+  "status": "scheduled",
   "title": "What my trading bot does when it's losing #shorts",
   "tags": [
    "trading bot",
@@ -20,7 +20,9 @@
    "paper trading",
    "trading psychology"
   ],
-  "description": "Most trading bots keep firing trades no matter how badly they're doing. Matrix Bot Paper Trader has survival rules built in:\n• Down 12.5% from its peak: probation. Trade size is cut in half, and Skeptic demands a 2.5x payoff instead of 2x.\n• Down 25%: kill switch. It sells everything, stops buying, and waits for you to turn it back on.\n\nFull Python source code, 8-bot team, free Alpaca paper account, setup guide for Windows and Mac.\n\nGet it here ($79, one-time): https://djamestune4.gumroad.com/l/paper-trader\n\nThe drawdown shown is an example. Paper trading only. Educational software, not financial advice. Trading involves risk.\n\n#tradingbot #riskmanagement #python #shorts"
+  "description": "Most trading bots keep firing trades no matter how badly they're doing. Matrix Bot Paper Trader has survival rules built in:\n• Down 12.5% from its peak: probation. Trade size is cut in half, and Skeptic demands a 2.5x payoff instead of 2x.\n• Down 25%: kill switch. It sells everything, stops buying, and waits for you to turn it back on.\n\nFull Python source code, 8-bot team, free Alpaca paper account, setup guide for Windows and Mac.\n\nGet it here ($79, one-time): https://djamestune4.gumroad.com/l/paper-trader\n\nThe drawdown shown is an example. Paper trading only. Educational software, not financial advice. Trading involves risk.\n\n#tradingbot #riskmanagement #python #shorts",
+  "youtube_id": "658Bl9kAUZA",
+  "publish_at": "2026-12-22T12:00:00-08:00"
  },
  {
   "file": "videos/video-12-day-in-the-life.mp4",
