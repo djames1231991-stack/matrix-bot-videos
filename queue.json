@@ -8,7 +8,7 @@
  },
  {
   "file": "videos/video-11-bad-month.mp4",
-  "status": "scheduled",
+  "status": "published",
   "title": "What my trading bot does when it's losing #shorts",
   "tags": [
    "trading bot",
@@ -26,7 +26,7 @@
  },
  {
   "file": "videos/video-12-day-in-the-life.mp4",
-  "status": "queued",
+  "status": "scheduled",
   "title": "A day in the life of my 8-bot trading team #shorts",
   "tags": [
    "trading bot",
@@ -38,7 +38,9 @@
    "alpaca api",
    "learn to trade"
   ],
-  "description": "While I'm at work, my bot team runs on a schedule: news check, chart scan, trade proposals, 13 safety checks, position sizing, and orders with a stop-loss, all on a paper account. After the close it updates the account, and after any losing trade Reaper runs a post-mortem.\n\nYou set it up once in about 20 minutes with the included guide for Windows and Mac.\n\nGet it here ($79, one-time): https://djamestune4.gumroad.com/l/paper-trader\n\nTimes are approximate and shown as an example schedule. Paper trading only. Educational software, not financial advice. Trading involves risk.\n\n#tradingbot #dayinthelife #python #shorts"
+  "description": "While I'm at work, my bot team runs on a schedule: news check, chart scan, trade proposals, 13 safety checks, position sizing, and orders with a stop-loss, all on a paper account. After the close it updates the account, and after any losing trade Reaper runs a post-mortem.\n\nYou set it up once in about 20 minutes with the included guide for Windows and Mac.\n\nGet it here ($79, one-time): https://djamestune4.gumroad.com/l/paper-trader\n\nTimes are approximate and shown as an example schedule. Paper trading only. Educational software, not financial advice. Trading involves risk.\n\n#tradingbot #dayinthelife #python #shorts",
+  "youtube_id": "dtiffStqaTQ",
+  "publish_at": "2026-12-23T12:00:00-08:00"
  },
  {
   "file": "videos/video-13-why-no-buy.mp4",
