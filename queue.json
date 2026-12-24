@@ -26,7 +26,7 @@
  },
  {
   "file": "videos/video-12-day-in-the-life.mp4",
-  "status": "scheduled",
+  "status": "published",
   "title": "A day in the life of my 8-bot trading team #shorts",
   "tags": [
    "trading bot",
@@ -44,7 +44,7 @@
  },
  {
   "file": "videos/video-13-why-no-buy.mp4",
-  "status": "queued",
+  "status": "scheduled",
   "title": "I asked my trading bot why it didn't buy TSLA #shorts",
   "tags": [
    "trading bot",
@@ -56,7 +56,9 @@
    "stock market",
    "tesla stock"
   ],
-  "description": "The setup was there and Hunter proposed the trade. But it only paid 1.3x the risk, and Skeptic's minimum is 2x. No signature, no order. Every \"no\" from Matrix Bot Paper Trader comes with a reason, so you learn as much from the trades it skips as from the ones it takes.\n\nFull Python source code, 8-bot team, free Alpaca paper account, setup guide for Windows and Mac.\n\nGet it here ($79, one-time): https://djamestune4.gumroad.com/l/paper-trader\n\nThe trade shown is an example. Paper trading only. Educational software, not financial advice. Trading involves risk.\n\n#tradingbot #python #algotrading #shorts"
+  "description": "The setup was there and Hunter proposed the trade. But it only paid 1.3x the risk, and Skeptic's minimum is 2x. No signature, no order. Every \"no\" from Matrix Bot Paper Trader comes with a reason, so you learn as much from the trades it skips as from the ones it takes.\n\nFull Python source code, 8-bot team, free Alpaca paper account, setup guide for Windows and Mac.\n\nGet it here ($79, one-time): https://djamestune4.gumroad.com/l/paper-trader\n\nThe trade shown is an example. Paper trading only. Educational software, not financial advice. Trading involves risk.\n\n#tradingbot #python #algotrading #shorts",
+  "youtube_id": "UB6KNIO3vrc",
+  "publish_at": "2026-12-24T12:00:00-08:00"
  },
  {
   "file": "videos/video-14-most-bots-vs-mine.mp4",
