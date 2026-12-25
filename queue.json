@@ -44,7 +44,7 @@
  },
  {
   "file": "videos/video-13-why-no-buy.mp4",
-  "status": "scheduled",
+  "status": "published",
   "title": "I asked my trading bot why it didn't buy TSLA #shorts",
   "tags": [
    "trading bot",
@@ -62,7 +62,7 @@
  },
  {
   "file": "videos/video-14-most-bots-vs-mine.mp4",
-  "status": "queued",
+  "status": "scheduled",
   "title": "Most trading bots vs. the one I built #shorts",
   "tags": [
    "trading bot",
@@ -73,7 +73,9 @@
    "risk management",
    "learn to trade"
   ],
-  "description": "One strategy vs. 8 bots that check each other. A black box vs. a bot that explains every trade. Trading harder when losing vs. cutting size at -12.5% and stopping at -25%. Real money from day 1 vs. paper money first. A monthly subscription vs. $79 once, and you own the code.\n\nMatrix Bot Paper Trader: full Python source code, free Alpaca paper account, setup guide for Windows and Mac.\n\nGet it here ($79, one-time): https://djamestune4.gumroad.com/l/paper-trader\n\nPaper trading only. Educational software, not financial advice. Trading involves risk.\n\n#tradingbot #python #algotrading #shorts"
+  "description": "One strategy vs. 8 bots that check each other. A black box vs. a bot that explains every trade. Trading harder when losing vs. cutting size at -12.5% and stopping at -25%. Real money from day 1 vs. paper money first. A monthly subscription vs. $79 once, and you own the code.\n\nMatrix Bot Paper Trader: full Python source code, free Alpaca paper account, setup guide for Windows and Mac.\n\nGet it here ($79, one-time): https://djamestune4.gumroad.com/l/paper-trader\n\nPaper trading only. Educational software, not financial advice. Trading involves risk.\n\n#tradingbot #python #algotrading #shorts",
+  "youtube_id": "ymM1Qy48M78",
+  "publish_at": "2026-12-25T12:00:00-08:00"
  },
  {
   "file": "videos/video-15-what-you-get-bright.mp4",
@@ -89,5 +91,51 @@
    "stock market for beginners"
   ],
   "description": "What you get:\n• Full Python source code\n• 20-minute setup guide for Windows and Mac, no coding needed\n• Works with a free Alpaca paper account\n• 8-bot decision team that explains every trade\n• History replay to test rules on years of data\n• Built-in kill switch at a 25% drawdown\n\nGet it here ($79, one-time): https://djamestune4.gumroad.com/l/paper-trader\n\nPaper trading only. Educational software, not financial advice. Trading involves risk.\n\n#tradingbot #python #papertrading #shorts"
+ },
+ {
+  "file": "videos/video-16-copycat.mp4",
+  "status": "queued",
+  "title": "My trading bot can copy famous investors. It still doesn't trust them. #shorts",
+  "tags": [
+   "trading bot",
+   "13F filings",
+   "copy trading",
+   "python trading bot",
+   "algorithmic trading",
+   "paper trading",
+   "learn to trade"
+  ],
+  "description": "🤖 Get the bot ($79): https://djamestune4.gumroad.com/l/paper-trader\n\nCopycat reads what top investors bought and sold from their 13F filings. But those filings arrive up to 45 days late, so Copycat only gives advice. It never trades and never vetoes on its own, and every buy still has to pass Skeptic's 13 checks. Copycat is off by default.\n\nFull Python source code, 8-bot team, free Alpaca paper account, setup guide for Windows and Mac.\n\nPaper trading only. Educational software, not financial advice. Trading involves risk.\n\n#tradingbot #copytrading #python #shorts"
+ },
+ {
+  "file": "videos/video-17-options-spreads.mp4",
+  "status": "queued",
+  "title": "My trading bot only trades options with defined risk #shorts",
+  "tags": [
+   "options trading",
+   "debit spread",
+   "call spread",
+   "put spread",
+   "trading bot",
+   "python trading bot",
+   "paper trading",
+   "options for beginners"
+  ],
+  "description": "🤖 Get the bot ($79): https://djamestune4.gumroad.com/l/paper-trader\n\nSpreads, the options bot, uses call spreads when a stock is set to rise and put spreads when it's set to fall, so the maximum loss is known up front. It never sells an uncovered option, Skeptic has to sign every spread, and it runs on paper only. Option prices are modeled, so real prices and fills will differ.\n\nFull Python source code, 8-bot team, free Alpaca paper account, setup guide for Windows and Mac.\n\nPaper trading only. Educational software, not financial advice. Trading involves risk.\n\n#optionstrading #tradingbot #python #shorts"
+ },
+ {
+  "file": "videos/video-18-scholar.mp4",
+  "status": "queued",
+  "title": "My trading bot has a researcher who doesn't believe anything #shorts",
+  "tags": [
+   "trading bot",
+   "backtesting",
+   "trading strategy",
+   "python trading bot",
+   "algorithmic trading",
+   "paper trading",
+   "overfitting"
+  ],
+  "description": "🤖 Get the bot ($79): https://djamestune4.gumroad.com/l/paper-trader\n\nScholar collects trading ideas, but every idea needs a source link. Testable ideas are replayed on both halves of years of history and must help in each without making the worst drop more than 2 points worse. Then Reaper tests them again. Scholar never changes the settings himself.\n\nFull Python source code, 8-bot team, free Alpaca paper account, setup guide for Windows and Mac.\n\nPaper trading only. Educational software, not financial advice. Trading involves risk.\n\n#tradingbot #backtesting #python #shorts"
  }
 ]
