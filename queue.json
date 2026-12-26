@@ -62,7 +62,7 @@
  },
  {
   "file": "videos/video-14-most-bots-vs-mine.mp4",
-  "status": "scheduled",
+  "status": "published",
   "title": "Most trading bots vs. the one I built #shorts",
   "tags": [
    "trading bot",
@@ -79,7 +79,7 @@
  },
  {
   "file": "videos/video-15-what-you-get-bright.mp4",
-  "status": "queued",
+  "status": "scheduled",
   "title": "A trading bot that explains every trade in plain English #shorts",
   "tags": [
    "trading bot",
@@ -90,7 +90,9 @@
    "alpaca",
    "stock market for beginners"
   ],
-  "description": "What you get:\n• Full Python source code\n• 20-minute setup guide for Windows and Mac, no coding needed\n• Works with a free Alpaca paper account\n• 8-bot decision team that explains every trade\n• History replay to test rules on years of data\n• Built-in kill switch at a 25% drawdown\n\nGet it here ($79, one-time): https://djamestune4.gumroad.com/l/paper-trader\n\nPaper trading only. Educational software, not financial advice. Trading involves risk.\n\n#tradingbot #python #papertrading #shorts"
+  "description": "What you get:\n• Full Python source code\n• 20-minute setup guide for Windows and Mac, no coding needed\n• Works with a free Alpaca paper account\n• 8-bot decision team that explains every trade\n• History replay to test rules on years of data\n• Built-in kill switch at a 25% drawdown\n\nGet it here ($79, one-time): https://djamestune4.gumroad.com/l/paper-trader\n\nPaper trading only. Educational software, not financial advice. Trading involves risk.\n\n#tradingbot #python #papertrading #shorts",
+  "youtube_id": "WbGbu9DValw",
+  "publish_at": "2026-12-26T14:00:00-08:00"
  },
  {
   "file": "videos/video-16-copycat.mp4",
