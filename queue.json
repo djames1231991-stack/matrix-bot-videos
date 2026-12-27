@@ -79,7 +79,7 @@
  },
  {
   "file": "videos/video-15-what-you-get-bright.mp4",
-  "status": "scheduled",
+  "status": "published",
   "title": "A trading bot that explains every trade in plain English #shorts",
   "tags": [
    "trading bot",
@@ -96,7 +96,7 @@
  },
  {
   "file": "videos/video-16-copycat.mp4",
-  "status": "queued",
+  "status": "scheduled",
   "title": "My trading bot can copy famous investors. It still doesn't trust them. #shorts",
   "tags": [
    "trading bot",
@@ -107,7 +107,9 @@
    "paper trading",
    "learn to trade"
   ],
-  "description": "🤖 Get the bot ($79): https://djamestune4.gumroad.com/l/paper-trader\n\nCopycat reads what top investors bought and sold from their 13F filings. But those filings arrive up to 45 days late, so Copycat only gives advice. It never trades and never vetoes on its own, and every buy still has to pass Skeptic's 13 checks. Copycat is off by default.\n\nFull Python source code, 8-bot team, free Alpaca paper account, setup guide for Windows and Mac.\n\nPaper trading only. Educational software, not financial advice. Trading involves risk.\n\n#tradingbot #copytrading #python #shorts"
+  "description": "🤖 Get the bot ($79): https://djamestune4.gumroad.com/l/paper-trader\n\nCopycat reads what top investors bought and sold from their 13F filings. But those filings arrive up to 45 days late, so Copycat only gives advice. It never trades and never vetoes on its own, and every buy still has to pass Skeptic's 13 checks. Copycat is off by default.\n\nFull Python source code, 8-bot team, free Alpaca paper account, setup guide for Windows and Mac.\n\nPaper trading only. Educational software, not financial advice. Trading involves risk.\n\n#tradingbot #copytrading #python #shorts",
+  "youtube_id": "BE9Un6IaL_w",
+  "publish_at": "2026-12-27T14:00:00-08:00"
  },
  {
   "file": "videos/video-17-options-spreads.mp4",
