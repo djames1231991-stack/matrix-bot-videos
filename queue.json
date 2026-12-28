@@ -96,7 +96,7 @@
  },
  {
   "file": "videos/video-16-copycat.mp4",
-  "status": "scheduled",
+  "status": "published",
   "title": "My trading bot can copy famous investors. It still doesn't trust them. #shorts",
   "tags": [
    "trading bot",
@@ -113,7 +113,7 @@
  },
  {
   "file": "videos/video-17-options-spreads.mp4",
-  "status": "queued",
+  "status": "scheduled",
   "title": "My trading bot only trades options with defined risk #shorts",
   "tags": [
    "options trading",
@@ -125,7 +125,9 @@
    "paper trading",
    "options for beginners"
   ],
-  "description": "🤖 Get the bot ($79): https://djamestune4.gumroad.com/l/paper-trader\n\nSpreads, the options bot, uses call spreads when a stock is set to rise and put spreads when it's set to fall, so the maximum loss is known up front. It never sells an uncovered option, Skeptic has to sign every spread, and it runs on paper only. Option prices are modeled, so real prices and fills will differ.\n\nFull Python source code, 8-bot team, free Alpaca paper account, setup guide for Windows and Mac.\n\nPaper trading only. Educational software, not financial advice. Trading involves risk.\n\n#optionstrading #tradingbot #python #shorts"
+  "description": "🤖 Get the bot ($79): https://djamestune4.gumroad.com/l/paper-trader\n\nSpreads, the options bot, uses call spreads when a stock is set to rise and put spreads when it's set to fall, so the maximum loss is known up front. It never sells an uncovered option, Skeptic has to sign every spread, and it runs on paper only. Option prices are modeled, so real prices and fills will differ.\n\nFull Python source code, 8-bot team, free Alpaca paper account, setup guide for Windows and Mac.\n\nPaper trading only. Educational software, not financial advice. Trading involves risk.\n\n#optionstrading #tradingbot #python #shorts",
+  "youtube_id": "34IK8p39KVg",
+  "publish_at": "2026-12-28T14:00:00-08:00"
  },
  {
   "file": "videos/video-18-scholar.mp4",
@@ -141,5 +143,50 @@
    "overfitting"
   ],
   "description": "🤖 Get the bot ($79): https://djamestune4.gumroad.com/l/paper-trader\n\nScholar collects trading ideas, but every idea needs a source link. Testable ideas are replayed on both halves of years of history and must help in each without making the worst drop more than 2 points worse. Then Reaper tests them again. Scholar never changes the settings himself.\n\nFull Python source code, 8-bot team, free Alpaca paper account, setup guide for Windows and Mac.\n\nPaper trading only. Educational software, not financial advice. Trading involves risk.\n\n#tradingbot #backtesting #python #shorts"
+ },
+ {
+  "file": "videos/video-19-hunter-vs-skeptic.mp4",
+  "status": "queued",
+  "title": "My trading bot argues with itself. Guess who wins. #shorts",
+  "tags": [
+   "trading bot",
+   "python trading bot",
+   "algorithmic trading",
+   "paper trading",
+   "fed meeting",
+   "risk management",
+   "learn to trade"
+  ],
+  "description": "🤖 Get the bot ($79): https://djamestune4.gumroad.com/l/paper-trader\n\nHunter wants to buy. Skeptic runs 13 checks first: fresh data, matching numbers, trend, payoff, a sane stop, not chasing, volatility, proven edge, costs, crowding, tilt, desperation and the news. In this example 12 pass, but the news check flags a Fed decision tomorrow, and that's a hard rule. Vetoed.\n\nTeam Hunter or Team Skeptic? Comment below.\n\nFull Python source code, 8-bot team, free Alpaca paper account, setup guide for Windows and Mac.\n\nThe trade shown is an example. Paper trading only. Educational software, not financial advice. Trading involves risk.\n\n#tradingbot #python #algotrading #shorts"
+ },
+ {
+  "file": "videos/video-20-gut-vs-math.mp4",
+  "status": "queued",
+  "title": "Your gut picks the position size. My bot uses math. #shorts",
+  "tags": [
+   "position sizing",
+   "risk management",
+   "trading bot",
+   "python trading bot",
+   "stop loss",
+   "paper trading",
+   "learn to trade"
+  ],
+  "description": "🤖 Get the bot ($79): https://djamestune4.gumroad.com/l/paper-trader\n\nOn a $10,000 paper account the bot never risks more than 1.5% on one trade: $150. Buy at $100 with a stop at $95 means $5 at risk per share, so $150 ÷ $5 = 30 shares. Every order is sized this way.\n\nHow much do you risk per trade? Comment a percentage.\n\nFull Python source code, 8-bot team, free Alpaca paper account, setup guide for Windows and Mac.\n\nThe trade shown is an example. Paper trading only. Educational software, not financial advice. Trading involves risk.\n\n#tradingbot #riskmanagement #python #shorts"
+ },
+ {
+  "file": "videos/video-21-circuit-breakers.mp4",
+  "status": "queued",
+  "title": "Bad day in the market? My trading bot pulls the plug. #shorts",
+  "tags": [
+   "trading bot",
+   "risk management",
+   "daily loss limit",
+   "kill switch",
+   "drawdown",
+   "python trading bot",
+   "paper trading"
+  ],
+  "description": "🤖 Get the bot ($79): https://djamestune4.gumroad.com/l/paper-trader\n\nThree circuit breakers: down 5% in a day, it sells everything and stops for the day. Down 10% in a week, no new buys until Monday. Down 25% from its peak, the kill switch fires and it waits for you to turn it back on.\n\nWould you follow these rules? Yes or no.\n\nFull Python source code, 8-bot team, free Alpaca paper account, setup guide for Windows and Mac.\n\nPaper trading only. Educational software, not financial advice. Trading involves risk.\n\n#tradingbot #riskmanagement #python #shorts"
  }
 ]
