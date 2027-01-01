@@ -165,7 +165,7 @@
  },
  {
   "file": "videos/video-20-gut-vs-math.mp4",
-  "status": "scheduled",
+  "status": "published",
   "title": "Your gut picks the position size. My bot uses math. #shorts",
   "tags": [
    "position sizing",
@@ -182,7 +182,7 @@
  },
  {
   "file": "videos/video-21-circuit-breakers.mp4",
-  "status": "queued",
+  "status": "scheduled",
   "title": "Bad day in the market? My trading bot pulls the plug. #shorts",
   "tags": [
    "trading bot",
@@ -193,7 +193,9 @@
    "python trading bot",
    "paper trading"
   ],
-  "description": "🤖 Get the bot ($79): https://djamestune4.gumroad.com/l/paper-trader\n\nThree circuit breakers: down 5% in a day, it sells everything and stops for the day. Down 10% in a week, no new buys until Monday. Down 25% from its peak, the kill switch fires and it waits for you to turn it back on.\n\nWould you follow these rules? Yes or no.\n\nFull Python source code, 8-bot team, free Alpaca paper account, setup guide for Windows and Mac.\n\nPaper trading only. Educational software, not financial advice. Trading involves risk.\n\n#tradingbot #riskmanagement #python #shorts"
+  "description": "🤖 Get the bot ($79): https://djamestune4.gumroad.com/l/paper-trader\n\nThree circuit breakers: down 5% in a day, it sells everything and stops for the day. Down 10% in a week, no new buys until Monday. Down 25% from its peak, the kill switch fires and it waits for you to turn it back on.\n\nWould you follow these rules? Yes or no.\n\nFull Python source code, 8-bot team, free Alpaca paper account, setup guide for Windows and Mac.\n\nPaper trading only. Educational software, not financial advice. Trading involves risk.\n\n#tradingbot #riskmanagement #python #shorts",
+  "youtube_id": "fUubzUZAqjQ",
+  "publish_at": "2027-01-01T14:00:00-08:00"
  },
  {
   "file": "videos/video-22-overnight-gap.mp4",
