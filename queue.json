@@ -198,6 +198,51 @@
   "publish_at": "2027-01-01T14:00:00-08:00"
  },
  {
+  "file": "videos/video-25-buy-or-skip-1.mp4",
+  "status": "queued",
+  "title": "Would you buy this chart? The bot said no. #shorts",
+  "tags": [
+   "stop loss",
+   "trading bot",
+   "buy or skip",
+   "risk management",
+   "python trading bot",
+   "paper trading",
+   "day trading for beginners"
+  ],
+  "description": "🤖 Get the bot ($79): https://djamestune4.gumroad.com/l/paper-trader\n\nBuy or skip? The chart looks great, but the stop sits just 60 cents under the entry. Skeptic blocks it, because normal price noise would hit that stop. Stops have to sit 1 to 4 ATR (average true range) from the entry.\n\nBuy or skip? Tell me in the comments.\n\nFull Python source code, 8-bot team, free Alpaca paper account, setup guide for Windows and Mac.\n\nThe example shown is for illustration. Paper trading only. Educational software, not financial advice. Trading involves risk.\n\n#tradingbot #stoploss #python #shorts"
+ },
+ {
+  "file": "videos/video-26-twelve-trades.mp4",
+  "status": "queued",
+  "title": "12 trades a day. Then it locks itself out. #shorts",
+  "tags": [
+   "overtrading",
+   "trading bot",
+   "trading rules",
+   "risk management",
+   "python trading bot",
+   "paper trading",
+   "trading psychology"
+  ],
+  "description": "🤖 Get the bot ($79): https://djamestune4.gumroad.com/l/paper-trader\n\nRule of the day: Guardrails allows at most 12 trades per day. After the 12th, new trades are locked until tomorrow. Overtrading is one of the quietest ways accounts leak money.\n\nToo many or too few? Comment below.\n\nFull Python source code, 8-bot team, free Alpaca paper account, setup guide for Windows and Mac.\n\nThe example shown is for illustration. Paper trading only. Educational software, not financial advice. Trading involves risk.\n\n#tradingbot #tradingpsychology #python #shorts"
+ },
+ {
+  "file": "videos/video-27-fire-a-bot.mp4",
+  "status": "queued",
+  "title": "You can fire one of my 8 bots. Which one? #shorts",
+  "tags": [
+   "trading bot",
+   "ai trading team",
+   "algorithmic trading",
+   "python trading bot",
+   "paper trading",
+   "stock market",
+   "automated trading"
+  ],
+  "description": "🤖 Get the bot ($79): https://djamestune4.gumroad.com/l/paper-trader\n\nHunter finds trades. Skeptic argues with him. Guardrails sizes every trade. Charts reads patterns. Chronicle reads the news. Spreads models options. Reaper autopsies losses. Scholar tests new ideas.\n\nYou can fire one. Which bot goes? Comment a name.\n\nFull Python source code, 8-bot team, free Alpaca paper account, setup guide for Windows and Mac.\n\nThe example shown is for illustration. Paper trading only. Educational software, not financial advice. Trading involves risk.\n\n#tradingbot #algotrading #python #shorts"
+ },
+ {
   "file": "videos/video-22-overnight-gap.mp4",
   "status": "queued",
   "title": "The stock jumped 6% overnight. My trading bot refused to buy. #shorts",
